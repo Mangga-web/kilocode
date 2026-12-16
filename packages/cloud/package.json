@@ -13,8 +13,8 @@
 	"dependencies": {
 		"@roo-code/telemetry": "workspace:^",
 		"@roo-code/types": "workspace:^",
-		"axios": "^1.7.4",
-		"zod": "^3.25.61"
+		"axios": "^1.20.0",
+		"zod": "^4.6.6"
 	},
 	"devDependencies": {
 		"@roo-code/config-eslint": "workspace:^",
